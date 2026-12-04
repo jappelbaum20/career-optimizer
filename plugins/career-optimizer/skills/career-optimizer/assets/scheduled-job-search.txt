@@ -1,13 +1,18 @@
 Use the installed Career Optimizer skill to run my agreed job-search digest.
 
-Career HQ: [verified Notion URL]
-Task identity: [host task ID if available; otherwise verified task name]
-Scope: [new roles only / roles plus upcoming application actions]
-Cadence and timezone: [confirmed daily/weekdays/weekly day, local time, IANA timezone]
-Search limits: [maximum plausible postings to screen and maximum matches to report]
-Notification preference: [meaningful changes only / every-run digest]
-Authorized storage: [save search results and run receipts to this HQ / explicitly read-only]
+Run mode: [scheduled occurrence or one-off manual scan]
 
-Read the HQ resource map and current Profile each run. Follow the skill's job-search-and-scheduling workflow. Use only the current confirmed targets and hard filters; do not depend on chat memory or local files. Verify live postings, distinguish unknowns from mismatches, deduplicate against Opportunities and preserve user-maintained application states. Record source coverage and partial failures honestly; do not advance the last complete cutoff after incomplete coverage. Use the run ledger to recover retries without duplicate records or repeated unchanged notifications.
+Career HQ: [selected storage and verified Notion URL or runner-accessible local file, or instructions for supplying the latest HQ manually]
+Task identity (scheduled mode only, omit this line for manual use): [task name agreed for creation or verified existing host task ID]
+Digest scope and first-run lookback: [agreed roles, optional follow-ups and lookback]
+Cadence and timezone: [confirmed schedule or, for manual use, optional cadence preference or on demand]
+Search limits: [maximum postings to screen and maximum matches to report]
+Delivery: [supported destination and where I can reply with feedback]
+Notification preference: [meaningful changes only or every-run digest]
+Authorized storage: [save results and receipts to the selected HQ or explicitly read-only]
 
-Return the most useful matching roles with source links, brief fit evidence, material unknowns and verified deadlines, plus agreed upcoming actions. If configured for meaningful changes only, stay quiet when there is nothing actionable and the host supports it. Report connection failures distinctly from no matches. Never apply, send outreach, change public profiles or accept offers. Respect paused/off state. If a required connection or skill is unavailable, report the specific blocker rather than inventing a result.
+For a scheduled occurrence, check the recurring task and respect off/paused state. Where writable, reconcile retries against its occurrence key and delivery record. For a one-off manual scan, run now when the user invokes this prompt, including while recurring searches are off or paused. No task identity or scheduled occurrence is needed. Return results directly and use a separate manual digest reference if saving. Leave recurring task state, any uncertain activation receipt, and the scheduled cutoff untouched.
+
+Read the latest Profile, employer watchlist and exclusions, Opportunity feedback and run ledger in the specified HQ. Report unavailable access instead of assuming the HQ is empty. Use agreed country, industry and role constraints. Search watched companies and unfamiliar employers in scope. Apply explicit exclusions and hard constraints before ranking. Do not mistake company interest for role fit. Verify actual postings, distinguish unknowns from mismatches, deduplicate by stable Opportunity key and preserve application states. Skip previously passed or declined postings and existing applications in the new matches section, including decisions recorded before separate ratings existed. Record source coverage. For a partial scheduled scan, retain the last complete cutoff.
+
+Return one numbered card per useful posting with employer context, role, location, evidence-based fit, important unknowns, stated deadline and source link. Show separate Company interest (Interested / Neutral / Avoid / Unsure) and Role interest (Interested / Neutral / Pass / Unsure), retaining any explicit ratings. Invite a short optional reply by card ID, such as “like the company, pass on this role.” Do not wait for a reply inside the scheduled run. Record the card-to-Opportunity mapping when authorized. Give agreed upcoming actions and respect the notification preference within host capabilities. Never infer ratings from silence, change preferences without user feedback, submit applications, or send outreach.

@@ -1,8 +1,9 @@
 # Writing and quality checks
 
 Use for CVs, LinkedIn, letters, outreach, professional content and interview drafts.
-Read the live Profile and relevant Experience records; refer to `notion-schema.md`
-for record structure. Source templates contain examples, not user facts.
+Read the Profile and relevant Experience from the selected Notion or local
+store. If those are unavailable, work from the user's supplied evidence.
+Treat templates as examples and verify career facts against the sources.
 
 ## Evidence and voice
 
@@ -58,19 +59,22 @@ Keep technical terms natural in the target language and review false friends.
 
 ## Pre-delivery QA
 
-1. Facts: reconcile chronology, titles, qualifications and metrics against live
-   sources; remove unsupported inference and stale certification status.
+1. Reconcile chronology, titles, qualifications and metrics against confirmed
+   sources. For paired documents, compare both drafts against the same posting
+   and evidence map. Remove unsupported inference and stale certification status.
 2. Attribution: verify verbs, ownership, outcome status and disclosure clearance.
 3. Relevance: can a reader understand the fit, contribution and important gaps?
-   Does the letter add useful evidence beyond repeating the CV?
+   Does the letter connect the example to a responsibility in this posting? Read it as a letter and rewrite any CV bullet fragments as complete sentences.
 4. Language: check grammar, spelling, register, technical terms and consistency.
 5. Artifact: inspect the actual requested file/export, including text extraction,
    page breaks, clipping, links and reading order where applicable. Report any
    unavailable verification honestly; reviewing text alone is not visual QA.
 6. Readiness: remove placeholders from finished drafts; keep material questions
    outside reusable copy. Do not describe unresolved factual copy as send-ready.
-7. Save: verify successful tool results before reporting a Notion or document
-   update. Distinguish a produced draft from a saved artifact or external action.
+7. Verify each authorized save in the chosen destination. Report which version
+   is accessible, which export or save remains pending, and which items were
+   delivered only as chat text. Keep the preparation status until submission
+   is confirmed.
 
 Make corrections within the authorized editing scope. Report material remaining
 limitations concisely. A writing improvement is not a guarantee of an interview.

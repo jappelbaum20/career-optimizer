@@ -1,7 +1,7 @@
 # Interviews, debriefs and negotiation
 
-Read the Profile, relevant Experience, target Opportunity and linked Activities.
-Use `notion-schema.md` for record structure and `writing-and-qa.md` for drafts.
+Read the Profile, relevant Experience, target Opportunity and linked Activities
+from the user's chosen Notion or local store. Use `writing-and-qa.md` for drafts.
 
 ## Interview preparation
 
@@ -36,7 +36,7 @@ timing while fresh. Separate observed statements from the user's interpretation
 and the assistant's inference; positive tone does not prove an offer is coming.
 When logging is requested, save a linked Activity and update only confirmed
 Opportunity changes. Record recurring questions or story improvements in the
-existing records; do not create a local file as a second source of truth.
+existing records in that store.
 Draft a thank-you or follow-up when useful, without sending it automatically.
 
 ## Offer and compensation capture
@@ -86,5 +86,5 @@ For multiple offers, compare guaranteed cash, variable upside, equity risk,
 mandate, growth, work conditions and user priorities. A weighted scorecard is
 optional; label provisional weights and test sensitivity. The user decides.
 When authorized, log confirmed terms, negotiation state and resolution in the
-existing Notion records. Never accept, decline, resign, send a counter or contact
+selected career records. Never accept, decline, resign, send a counter or contact
 an employer automatically. Sensitive pay details are not stored by default.

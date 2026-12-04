@@ -1,15 +1,20 @@
-# Compatibility and design evidence
+# Host compatibility
 
-Checked 2026-10-14 against official documentation:
+Career Optimizer 3.1.0 ships the same workflow in two packages. Both include onboarding, local and Notion storage instructions, job feedback, scheduling prompts and application writing guidance. Choose the package for your install surface.
 
-- [Package your plugin](https://developers.openai.com/plugins/build/plugins): root `plugin.json` with the Agent Plugins schema, skills under `skills/`, OpenAI presentation in `extensions.com.openai`, and repository marketplace layout. No MCP server, hooks or secret-bearing configuration is bundled.
-- [Build skills](https://learn.chatgpt.com/docs/build-skills): skill entrypoint/frontmatter, progressive resources and UI metadata.
-- [Plugins](https://learn.chatgpt.com/docs/plugins): installation and available surfaces are account/workspace dependent.
-- [Scheduled tasks](https://learn.chatgpt.com/docs/automations): tasks can use skills and connected tools; web tasks cannot depend on local folders; test before scheduling and inspect actual runs.
-- [GPT-6.1 Sol](https://developers.openai.com/api/docs/models/gpt-6.1-sol) and [GPT-6 guidance](https://developers.openai.com/api/docs/guides/latest-model?model=gpt-6.1-sol): explicit outcomes, scoped autonomy, instruction auditing and proportionate verification. The family prompting guide describes Astra-observed behaviors and says to evaluate on the chosen model; it is not evidence of a Sol-specific performance gain.
+| Surface | Package and installation |
+|---|---|
+| ChatGPT Skills | Upload `career-optimizer-skill-3.1.0.zip` from **Plugins → Skills → Add → Upload from your computer**. Skill uploads depend on workspace settings. [ChatGPT Skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) |
+| Claude Skills | Upload `career-optimizer-skill-3.1.0.zip` from **Customize → Skills → + → Create skill → Upload a skill** and enable it. The workspace needs Skills and code execution/file creation enabled. [Claude Skills](https://support.claude.com/en/articles/12512180-use-skills-in-claude) |
+| Claude Code | Extract the skill ZIP into the project's `.claude/skills/` directory. Its entrypoint will be `.claude/skills/career-optimizer/SKILL.md`. [Claude Code skills](https://code.claude.com/docs/en/skills) |
+| ChatGPT/Codex plugin | Use `Career-Optimizer-3.1.0.zip` on a surface that accepts a plugin ZIP. In Codex, the repository marketplace remains available. The plugin has a root `plugin.json` and the skill in `skills/career-optimizer/`. [Plugin format](https://developers.openai.com/plugins/build/plugins) |
 
-The new structure uses a short entrypoint, focused references, capability discovery and recoverable state. It does not set a model, reasoning effort or API parameter. Future model compatibility is not guaranteed without a fresh test.
+## Tools and persistence
 
-Notion schema mechanics were checked against the currently exposed Notion connector descriptions (database creation, page creation, fetch and data-source querying). Runtime instructions require reading the recipient's actual tools and schema. No live personal database was created for development testing.
+For Notion, connect the recipient's account in the host and check access to the intended career page. A connected Notion workspace in one host needs a separate connection in the other. For a local record, use a filesystem-enabled host with a durable user-selected file. In hosted chat, download the updated record and supply the latest copy to resume.
 
-Publishing a GitHub release is distinct from submission/review in the OpenAI public plugin directory. No directory approval or installation in a recipient account is claimed.
+Live discovery uses the host's web tools. Unattended searches also need a scheduler and access to the approved search criteria at run time. A hosted task typically cannot read a file on the recipient's computer. The skill checks capabilities where the task will run and reports the scheduler's actual status. [ChatGPT automations](https://learn.chatgpt.com/docs/automations)
+
+Users can dictate where voice or dictation is available, or type their answers. Document export and rendering depend on the available file tools. The workflow uses the model selected in the host.
+
+The packaging checks inspect archive layout, references and source parity. Live acceptance procedures and their execution status are recorded in the [validation guide](VALIDATION.md).

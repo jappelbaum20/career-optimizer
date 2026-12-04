@@ -7,13 +7,16 @@ Use `writing-and-qa.md` for every external-facing draft and
 
 ## Start from the live career record
 
-- Read the Notion Career HQ and Profile page for confirmed facts,
-  preferences, languages, discretion, disclosure boundaries and current goals.
-- Query relevant Experience records for achievements and personal contribution.
+- Use the storage choice in the setup checkpoint. Read the confirmed Profile
+  and relevant Experience from the selected Notion Career HQ or local career
+  record. In a chat without access, use the user's supplied snapshot or answers.
+  Respect their choice before reading or writing any other destination.
+- Check preferences, languages, discretion, disclosure boundaries and current
+  goals. Gather achievements and personal contribution from relevant Experience.
 - For a specific role, read its Opportunities record and linked Activities.
 - Documents is optional: use it for references to templates and saved artifacts.
-- Use `notion-schema.md` for properties, relations and allowed statuses;
-  this reference does not define a competing schema.
+- Use the selected store's record identifiers and status vocabulary. A local
+  record identifier can locate evidence just as a Notion record link can.
 - A past CV, LinkedIn snapshot or conversation can supply evidence, but does
   not silently override a more recent confirmed record. Resolve conflicts.
 - Missing onboarding detail should prompt focused questions, not prevent a
@@ -28,8 +31,9 @@ Use `writing-and-qa.md` for every external-facing draft and
 2. Extract responsibilities, explicit requirements, preferences, location,
    work arrangement, deadlines and compensation if stated. Preserve a concise
    posting summary so the role remains understandable if the URL disappears.
-3. Map important requirements to Experience evidence: direct match,
-   transferable evidence, known gap, or unknown. Link the supporting records.
+3. Map important requirements to Experience evidence as a direct match,
+   transferable evidence, known gap, or unknown. Note the supporting record,
+   CV section or user-confirmed statement for each claim.
 4. Separate an employer's explicit eligibility condition from a preference or
    an inferred convention. Verify current legal/work-rights claims when needed.
 5. Give a qualitative assessment using the schema's Strong / Possible / Stretch / Excluded / Unknown labels, explain
@@ -87,14 +91,37 @@ show coverage; never label a self-made keyword count as an ATS assessment.
 2. Pick one credible connection between the user's experience and the mandate.
 3. Open with the role and that connection. Develop two or three useful evidence
    points rather than retelling the CV or forcing a fixed paragraph template.
-4. Show company-specific motivation from the user's account or verified public
-   information. Do not invent enthusiasm, values alignment or personal history.
+4. Use the user's stated motivation when available. A verified public company
+   fact can explain how their experience relates to the role. A saved employer
+   preference alone cannot establish personal motivation for this position.
 5. Close with the contribution the evidence supports and a suitable next step.
 6. Adapt language and format to explicit employer requirements and the user's
    preference. Named projects are optional; approved anonymized evidence works.
 
 Produce a complete draft, with unresolved facts outside the copy-ready artifact.
 Never leave template tokens in a draft described as ready to send.
+
+## From a job card to a CV and cover letter
+
+When the user asks to tailor both, reuse the selected Opportunity, its dated
+posting, the confirmed Profile and the relevant Experience. Resolve an
+ambiguous card before tailoring. If the opening has changed or closed, tell
+the user and identify the posting version used. A request to follow a company
+or skip its current opening only updates the requested feedback.
+
+Use one requirements-to-evidence map for both drafts. Put the strongest
+relevant achievement early in the CV. Use the letter to explain how a
+specific example fits the employer's mandate. Keep titles, dates, ownership,
+metrics and disclosure wording consistent across both. Put evidence references,
+uncertainties and the rationale for edits outside the applicant-facing copy.
+If the user corrects an experience while reviewing one draft, reconcile the
+other requested draft and, when authorized, update the underlying record.
+
+Return both drafts in the requested language and format. If no document
+exporter is available, return complete copyable text and identify the
+outstanding export. When saving is requested, use separate versions linked
+to the same Opportunity and preserve the master CV. Verify each save
+individually and identify any outstanding item if only one succeeds.
 
 ## Experience and project intake
 
@@ -134,7 +161,7 @@ every derivative document automatically.
 6. Keep the Opportunity in a preparation status until the user reports submission
    or another authoritative source confirms it. Preparing files is not applying.
 7. Log authorized updates as linked Activities and update the Opportunity's
-   confirmed status and next step using `notion-schema.md`.
+   confirmed status and next step in the selected store.
 
 For an interview invitation, offer stage-specific prep. For a rejection, capture
 the stated reason separately from guesses and draft a response only if useful.
@@ -182,11 +209,9 @@ Tags and hashtags are optional. Drafting never authorizes publication.
 
 ## Discovery and funnel review
 
-For job scans, use current Profile targets and user-defined hard filters.
-Search current employer career pages or connected sources; verify role identity,
-availability, dates and material constraints. Dedupe against Opportunities.
-Surface a short list with source links, fit rationale, known gaps and unknowns.
-Do not hide all stretch roles unless that is the user's preference.
+For job scans and replies to job cards, follow
+[Job searches and scheduling](job-search-and-scheduling.md) so employer and role
+feedback are captured independently across manual and recurring searches.
 
 For search reviews, read Opportunities and Activities over a stated period:
 

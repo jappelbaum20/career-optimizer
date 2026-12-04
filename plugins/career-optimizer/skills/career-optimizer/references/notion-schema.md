@@ -8,13 +8,13 @@ For new setup, create **Career HQ — [preferred name]** in the user's selected 
 
 ## Small core, optional depth
 
-Create the Profile page and three databases below. Add Documents only when file tracking is useful. Put contacts and interviews in Activities initially; split them later only if the user needs it. Name changes are fine: the resource map, not a hard-coded title, identifies the sources. Existing compatible databases can be reused. Schema version: 1.
+Create the Profile page and three databases below. Add Documents only when file tracking is useful. Put contacts and interviews in Activities initially; split them later only if the user needs it. Name changes are fine: the resource map, not a hard-coded title, identifies the sources. Existing compatible databases can be reused. Schema version 2 adds employer preferences and independent posting feedback. For an existing version 1 HQ, read the current Profile, database schemas and property mappings first. Treat missing feedback fields as unrated. Offer additive properties or use distinctly labelled page-body entries if new properties are unavailable. Preserve existing Status, Fit, notes, records and database IDs. Record the version and actual mappings after verification. A read or plugin update alone never changes a workspace.
 
 ### Career HQ page
 
 - **Purpose and owner:** career objective, preferred name, private/shared scope as observed.
 - **Resource map:** Profile page URL; each database URL and data source ID; property-name mappings if reusing an existing schema; optional document folder link.
-- **Setup:** onboarding states and current step, deferred topics, outstanding conflicts, storage consent and exclusions.
+- **Setup:** storage choice, quick/full intake path, onboarding step and states, deferred topics, outstanding conflicts, storage consent and exclusions, next action and updated date.
 - **Search configuration:** roles, hard filters and preferences live in Profile; link to them rather than maintaining a second editable copy. Record schedule cadence/time/timezone, notification policy, scan limits, scheduler task ID, state, next run, and last verified date.
 - **Run ledger:** run key, started/finished at, per-source coverage, completed/partial/failed, last complete search cutoff, result counts, delivered opportunity IDs, errors and pending operations. Keep recent entries here; archive older entries to a linked page when size affects retrieval.
 - **Change/migration receipts:** old-to-new ID map, counts and pending items. Never store secrets here.
@@ -23,11 +23,12 @@ Create the Profile page and three databases below. Add Documents only when file 
 
 1. Current goal, preferred name, language and optional document contact details.
 2. Verified role chronology, exact official titles, education and certifications with status/dates; evidence source and last confirmation date.
-3. Search preferences: ranked roles/sectors, seniority, locations/remote/travel, timing, work eligibility if relevant, hard filters vs flexible preferences, optional compensation target/currency/period. Blank means unknown, not zero or unconstrained.
+3. Search preferences. Record ranked role families and seniority, target/excluded countries and industries, openness to adjacent roles or sectors, relocation, remote work locations, travel, timing and relevant work eligibility. For optional compensation capture currency and period. Keep a requirement, preference, exclusion, explicit openness or unanswered dimension distinguishable. A broad “open” answer may coexist with a specific exclusion.
 4. Evidence-backed strengths, transferable skills, known gaps; links to Experience.
 5. Voice and document conventions: language/spelling, approved sample, format preferences, master document/source links.
 6. Disclosure rules: what may be named, sensitive figures, approved generic wording, confidentiality exceptions explicitly confirmed by the user.
 7. Storage preferences and review date. Current salary, health/family context and other sensitive details are not required; save only with explicit opt-in.
+8. Employer preferences. Maintain named employers to watch, explicit avoid entries and any scope (for example, a subsidiary or country). Each current entry carries company, Company interest, scope, optional reason, source and review date. A neutral or unsure reaction may remain local to the card. When the user follows an employer, keep the watch entry even after a posting closes. Preserve corrections and their dates in Activities. An explicitly narrowed exception stays narrow.
 
 ### Experience database
 
@@ -60,6 +61,12 @@ Page body: context, personal responsibility, actions, outcomes, scale/metrics wi
 | Status | Select: Discovered, Saved, Drafting, Ready, Applied, Interview, Offer, Accepted, Rejected, Withdrawn, Closed | User workflow state |
 | Availability | Select: Verified open, Unverified, Closed | Separate posting availability from application progress |
 | Fit | Select: Strong, Possible, Stretch, Excluded, Unknown | Evidence-based judgment, not a hiring probability |
+| Company interest | Select: Interested, Neutral, Avoid, Unsure | Explicit reaction to the employer, blank until rated |
+| Role interest | Select: Interested, Neutral, Pass, Unsure | Explicit reaction to this posting, blank until rated |
+| Company reason | Text | Optional reason and scope stated by the user |
+| Role reason | Text | Optional reason for this specific posting |
+| Company reviewed on | Date | Most recent company-axis feedback on this card |
+| Role reviewed on | Date | Most recent role-axis feedback on this card |
 | First Seen | Date | First discovery |
 | Last Checked | Date | Source verification date |
 | Posted | Date | Source date only |
@@ -70,6 +77,8 @@ Page body: context, personal responsibility, actions, outcomes, scale/metrics wi
 | Last Surfaced | Date | Digest delivery deduplication |
 
 Page body: short JD snapshot/summary with source/date; requirements and evidence matches; unknown hard filters; stated pay with currency and period; strengths/gaps; user preference signals and explicit rejection reasons; document version links; status history and activity links. Compensation absent from a posting stays unknown. Never overwrite user-maintained Status during a scan. “Closed” availability does not imply rejection of an existing application.
+
+A card may show Company interest Interested and Role interest Pass at the same time. Save each axis independently and leave an unanswered axis untouched. Only a confirmed employer-level signal changes Profile's ongoing watch/avoid preference. A pass on a specific posting applies to that opportunity. A dated Review activity records the changed axis, scope and reason, linked to the Opportunity where applicable. Keep user interest separate from evidence-based Fit, application Status and posting Availability.
 
 ### Activities database
 

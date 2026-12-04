@@ -1,4 +1,31 @@
-# Validation record — 3.0.0
+# Career Optimizer validation
+
+## 3.1.0 · December 4, 2026
+
+Four reviewers examined intake and storage, search and scheduling, application writing, and packaging. A separate reviewer exercised the workflow with fictional recipient data. The scenarios below distinguish checks that touched actual files or public sources from simulated host operations.
+
+| Area | Exercise and result |
+|---|---|
+| Local intake and resume | Copied the blank JSON, wrote a fictional profile and confirmed experience, reopened revision 1 in a fresh process, and recovered the last completed step. Revision 2 retained an unrecognized field and stable IDs. A hosted-file simulation generated a parseable revision 3 while preserving the input copy. |
+| Company and role feedback | Marked a company Interested and posting TW-101 Pass. The employer stayed watched. A second opening, TW-118, remained eligible with no inherited role rating. Both application statuses and fit assessments survived the update. |
+| CV and letter | Wrote and read back two separate text drafts for TW-118. Both referenced the same approved experience and opportunity. A review found a CV-style sentence fragment in the letter. The writing checklist now explicitly checks for complete sentences and a connection to the posting. |
+| Live posting and evidence | A reviewer opened Aktos’s Product Implementation Specialist posting on its public ATS. The posting asked for multi-month implementation ownership and basic SQL and Excel. The fictional candidate had supported a four-month CRM migration, written a guide and trained six colleagues. The CV bullet used those facts. The letter connected them to onboarding. Ownership, SQL and Excel remained unconfirmed. The reviewer identified the CV as required and the letter as an optional practice draft. [Posting checked](https://job-boards.greenhouse.io/applytoaktos/jobs/5687849004) |
+| Schedule prompt | Filled a first-Monday, 08:15 Europe/London prompt for a browser session with a local-file user. Review uncovered that the old template could skip an expressly requested manual scan while recurrence was off. The revised manual prompt contained no task ID or unfilled placeholders. A simulated manual run preserved the saved schedule state and recurring cutoff. |
+| Existing Notion HQ | A synthetic schema-upgrade fixture retained renamed status and fit fields, Interview status, original notes, and page, database and data-source IDs. New feedback could be stored in the page body. The onboarding guide also maps the first two legacy setup steps by meaning. |
+| Packaging | Validated the plugin manifest, skill metadata, local template, reference containment and marketplace target. Six deliberately invalid packages were rejected. The two ZIPs were read back against canonical source and compared across clean builds. |
+
+Live recipient installation in ChatGPT and Claude, device microphone transcription, private Notion permissions, unattended scheduler delivery, and rendered PDF or DOCX layout still depend on the recipient environment. The review used typed synthetic transcripts, a public posting and local draft files. No personal workspace or live schedule was needed.
+
+### Recipient checks
+
+1. Install the matching asset in a fresh chat. Choose a private Notion parent or your local file and share one experience. Check the saved record, reopen it and ask where you left off.
+2. Enter one hard constraint and one flexible preference. Run a scan, rate the employer and the job independently, then ask which preference will apply to another opening.
+3. Select a card and request a tailored CV and cover letter. Check both against your original and inspect the actual exported files if requested.
+4. If you want recurring searches, review the completed prompt, verify the actual task and its first unattended digest, then try changing or pausing it. A web-only local-file session should offer a manual run with the latest file.
+
+---
+
+## Historical validation record — 3.0.0
 
 Date: 2026-10-14.
 

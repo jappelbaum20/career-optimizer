@@ -1,0 +1,31 @@
+{
+  "schema_version": 2,
+  "revision": 0,
+  "setup": {
+    "storage": "local",
+    "path": null,
+    "current_step": 1,
+    "step_states": {},
+    "unresolved": [],
+    "storage_exclusions": [],
+    "next_action": null,
+    "updated_at": null
+  },
+  "profile": {
+    "goal": null,
+    "chronology": [],
+    "education_and_credentials": [],
+    "search_preferences": {},
+    "employer_preferences": [],
+    "writing_preferences": {},
+    "disclosure": {}
+  },
+  "experience": [],
+  "opportunities": [],
+  "activities": [],
+  "documents": [],
+  "schedule": {
+    "state": "off"
+  },
+  "runs": []
+}

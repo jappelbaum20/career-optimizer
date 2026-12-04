@@ -1,5 +1,14 @@
 # Changes
 
+## 3.1.0 — 2026-12-04
+
+- Choose Notion, a portable local career file, or chat-only intake before sharing career details. Resume with the same record in ChatGPT or Claude.
+- Capture spoken or typed experience, location and industry constraints, employer watchlists and exclusions. Preserve previous Notion records and application states.
+- Rate the employer and the vacancy separately on every job card. Follow a company after passing on a role, correct a decision, and use feedback in the next scan.
+- Configure the digest cadence, time zone and delivery. Take the filled prompt into a manual scan if the scheduled runner cannot access the chosen record.
+- Tailor a CV and cover letter for the same posting from confirmed evidence, with separate draft and save receipts.
+- Release a shared ChatGPT/Claude skill ZIP alongside the existing ChatGPT/Codex plugin format, setup guide and SHA-256 checksums.
+
 ## 3.0.0 — 2026-10-14
 
 - Packaged the generic v2 career template as a portable ChatGPT/Codex plugin with a repository marketplace and distributable ZIP.
