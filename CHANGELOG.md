@@ -1,5 +1,13 @@
 # Changes
 
+## 3.2.0 — 2026-12-04
+
+- Intake explicitly invites past CVs and letters. The user can use a document for facts, writing style, layout, or more than one purpose.
+- Save separate CV and letter defaults for design, wording and the selected master in an existing Notion or local Career HQ.
+- Fill copies of an editable CV and letter template, including previously completed examples. Remember approved section mappings and handle template revisions and inaccessible originals.
+- Apply a font, color, layout or wording change to one draft or future documents according to the user’s instructions.
+- Added a walkthrough of the intake decisions and examples for first-time and returning users.
+
 ## 3.1.0 — 2026-12-04
 
 - Choose Notion, a portable local career file, or chat-only intake before sharing career details. Resume with the same record in ChatGPT or Claude.

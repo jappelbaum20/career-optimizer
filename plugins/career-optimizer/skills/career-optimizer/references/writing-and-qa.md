@@ -4,6 +4,8 @@ Use for CVs, LinkedIn, letters, outreach, professional content and interview dra
 Read the Profile and relevant Experience from the selected Notion or local
 store. If those are unavailable, work from the user's supplied evidence.
 Treat templates as examples and verify career facts against the sources.
+For past application samples or a custom layout, follow
+[Past applications and editable templates](document-templates.md).
 
 ## Evidence and voice
 
@@ -65,11 +67,15 @@ Keep technical terms natural in the target language and review false friends.
 2. Attribution: verify verbs, ownership, outcome status and disclosure clearance.
 3. Relevance: can a reader understand the fit, contribution and important gaps?
    Does the letter connect the example to a responsibility in this posting? Read it as a letter and rewrite any CV bullet fragments as complete sentences.
-4. Language: check grammar, spelling, register, technical terms and consistency.
+4. Check grammar, spelling, register, technical terms and the approved voice
+   for each document. A letter may use a different register from the CV.
 5. Artifact: inspect the actual requested file/export, including text extraction,
    page breaks, clipping, links and reading order where applicable. Report any
    unavailable verification honestly; reviewing text alone is not visual QA.
-6. Readiness: remove placeholders from finished drafts; keep material questions
+6. For a filled template, check all sections against the previous recipient,
+   employer, job and date. Preserve valid career history, check the agreed
+   font and colors, and run the template's reopen and render checks.
+   Remove placeholders from finished drafts; keep material questions
    outside reusable copy. Do not describe unresolved factual copy as send-ready.
 7. Verify each authorized save in the chosen destination. Report which version
    is accessible, which export or save remains pending, and which items were

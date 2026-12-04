@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "career-optimizer",
-  "version": "3.1.0",
+  "version": "3.2.0",
   "description": "Career coaching with a private local or Notion career record, separate company and role feedback, and recurring job searches.",
   "author": { "name": "jappelbaum20", "url": "https://github.com/jappelbaum20" },
   "homepage": "https://github.com/jappelbaum20/career-optimizer",
@@ -12,7 +12,7 @@
       "interface": {
         "displayName": "Career Optimizer",
         "shortDescription": "Career profiles, tailored applications and job digests",
-        "longDescription": "Choose a local file or Notion for your career record. Turn experience into tailored CVs and cover letters, rate employers and roles independently, and choose a search schedule when your host supports it.",
+        "longDescription": "Choose a local file or Notion for your career record. Use your experience, preferred design and wording to tailor CVs and cover letters. Rate employers and roles independently and choose a search schedule when your host supports it.",
         "developerName": "jappelbaum20",
         "category": "Productivity",
         "capabilities": ["Read", "Write"],
@@ -20,7 +20,7 @@
         "defaultPrompt": [
           "Set up Career Optimizer one step at a time and help me choose where to save my career record.",
           "Find jobs matching my profile and help me configure a weekly digest.",
-          "Tailor my CV and prepare me for this job interview."
+          "Tailor my CV and cover letter for this role using my preferred design and wording."
         ]
       }
     }

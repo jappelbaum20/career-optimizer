@@ -2,16 +2,16 @@
 
 A skill for ChatGPT and Claude that turns your career history into a job search and tailored applications. Start with a private Notion page or a career file you keep locally. You can try it in chat before choosing.
 
-[Download v3.1.0](https://github.com/jappelbaum20/career-optimizer/releases/tag/v3.1.0) · [Setup guide](docs/START-HERE.md)
+[Download v3.2.0](https://github.com/jappelbaum20/career-optimizer/releases/tag/v3.2.0) · [Setup guide](docs/START-HERE.md)
 
 ## Install
 
 | Where you use it | What to install |
 |---|---|
-| ChatGPT Skills or Claude Skills | Download `career-optimizer-skill-3.1.0.zip` from the release and upload it in your app’s Skills settings. |
-| ChatGPT with plugin ZIP import | Download `Career-Optimizer-3.1.0.zip` and use the plugin import flow. |
+| ChatGPT Skills or Claude Skills | Download `career-optimizer-skill-3.2.0.zip` from the release and upload it in your app’s Skills settings. |
+| ChatGPT with plugin ZIP import | Download `Career-Optimizer-3.2.0.zip` and use the plugin import flow. |
 | Claude Code | Extract the skill ZIP into your personal or project skills directory so it contains `career-optimizer/SKILL.md`. |
-| Codex repository marketplace | Run `codex plugin marketplace add jappelbaum20/career-optimizer --ref v3.1.0` and install Career Optimizer from that source. |
+| Codex repository marketplace | Run `codex plugin marketplace add jappelbaum20/career-optimizer --ref v3.2.0` and install Career Optimizer from that source. |
 
 Use the named download links in the release notes. GitHub’s automatic source archives contain the whole development repository. Host controls and permissions vary by account. [Installation details and official guides](docs/COMPATIBILITY.md)
 
@@ -22,8 +22,11 @@ Use the named download links in the release notes. GitHub’s automatic source a
 - **Tell your story.** Type or use voice input where available. Start with one project, what you personally did and what changed. A CV is optional. You can pause and resume.
 - **Set search boundaries.** Name target or excluded countries, industries and companies. Record where you can work remotely, whether you would relocate, and which preferences are flexible.
 - **Review the company and the job independently.** Say “Watch this company, pass on this role.” Its next suitable opening can still appear. You can correct either choice later.
+- **Bring your own documents.** Share past CVs and letters to supply career facts, show how you write, or choose a layout. You can upload a CV template, a letter template, both, or neither. Save separate fonts, colors, layouts and wording preferences for each. For example, “Use my blue CV template and my plain black letter. Make only today’s CV headings green.”
 - **Tailor an application.** Pick a posting and ask for a CV and cover letter together. Both draw from the same confirmed experience and disclosure choices. You decide when to apply.
 - **Choose a rhythm.** Try a scan, then choose off, daily, weekdays, weekly or another supported schedule. The skill gives you the completed search prompt and verifies a task when your host can run it.
+
+See the [intake walkthrough](docs/INTAKE-WALKTHROUGH.md) for the questions, sample paths and decisions behind them.
 
 ## Where your information goes
 

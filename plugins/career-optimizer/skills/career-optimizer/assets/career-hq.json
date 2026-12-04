@@ -17,7 +17,18 @@
     "education_and_credentials": [],
     "search_preferences": {},
     "employer_preferences": [],
-    "writing_preferences": {},
+    "writing_preferences": {
+      "cv": {
+        "design": {},
+        "wording": {},
+        "template_key": null
+      },
+      "letter": {
+        "design": {},
+        "wording": {},
+        "template_key": null
+      }
+    },
     "disclosure": {}
   },
   "experience": [],

@@ -1,5 +1,21 @@
 # Career Optimizer validation
 
+## 3.2.0 · December 4, 2026
+
+**Intake review.** A separate agent traced five fictional entry points against the skill instructions. They covered a quick shortlist without documents, a full spoken intake, a returning user with a paused schedule, an urgent letter with no save, and a CV layout accompanied by an old letter used for tone. The review led to explicit quick paths for a CV-only user or an exploratory search, optional work/study/volunteering examples, and an immediately usable starting layout when no template is supplied. The questions, decision rules and remaining usability questions are in the [intake walkthrough](INTAKE-WALKTHROUGH.md). These are instruction walkthroughs. They do not measure how long setup takes real users.
+
+**Documents and preferences.** A reviewer used four fictional Word source files: a past CV, a past letter, a completed CV master and a letter template. They inspected the examples for facts and voice, recorded separate CV and letter defaults and versioned template references in a local Career HQ, and filled copies for two fictional applications.
+
+| Executed check | Result |
+|---|---|
+| Editable masters | Reopened six generated DOCX files (two paired versions for one application and a pair for the next application). Inspected a CV table and header, a token spanning multiple formatted runs, and repeated fields including a footer. Verified the hashes of all four original files after generation. |
+| Evidence and voice | CVs used a verb-led, confirmed achievement. Letters used a complete first-person sentence and tied the evidence to the current role. Checks covered prior addressees, unsupported metrics and qualifications, remaining tokens and private document properties. |
+| One-off and standing preferences | Applied a rust accent and Liberation Serif to one CV. Reloaded the saved local HQ in a fresh process for the second application. It reused the original navy and DejaVu Sans CV design. Letter preferences remained separate. |
+| Layout | Rendered all six documents with LibreOffice and inspected the pages. An initial preview exposed a theme-linked title divider that retained its old color. After repair, the reviewer checked the dividers, fonts, text bounds and page count. |
+| Packages | Validated the manifest, skill links and separate blank CV/letter settings. Seven negative fixtures were rejected. Built both archives twice, compared the results and checked the release files against SHA-256 digests. |
+
+The fixtures exercised actual file editing, rendering and local save/reload. They did not exercise recipient-account imports, live Notion writes, a microphone, or unattended scheduling. Document editing and font availability depend on the host. The setup guide explains when an editable original must be reattached.
+
 ## 3.1.0 · December 4, 2026
 
 Four reviewers examined intake and storage, search and scheduling, application writing, and packaging. A separate reviewer exercised the workflow with fictional recipient data. The scenarios below distinguish checks that touched actual files or public sources from simulated host operations.

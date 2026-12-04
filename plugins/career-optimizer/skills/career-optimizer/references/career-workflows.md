@@ -49,8 +49,9 @@ incomplete, state uncertainty instead of treating absence as lack of skill.
 
 1. Establish general refresh versus tailoring to a specific posting, required
    language, format, requested attachments and submission constraints.
-2. Use the user's chosen baseline or closest relevant master from Documents
-   when available. Preserve original assets; make a distinguishable revision.
+2. Use the chosen CV master or approved CV defaults. For historical examples
+   and supplied layouts, follow [Past applications and editable templates](document-templates.md)
+   to learn approved choices and edit a copy of the actual template.
 3. Select evidence by relevance to the role, not by prestige or monetary size
    alone. Make the current role understandable even if it lacks headline metrics.
 4. Draft a brief summary only when it adds specific positioning. Preserve actual
@@ -95,8 +96,10 @@ show coverage; never label a self-made keyword count as an ATS assessment.
    fact can explain how their experience relates to the role. A saved employer
    preference alone cannot establish personal motivation for this position.
 5. Close with the contribution the evidence supports and a suitable next step.
-6. Adapt language and format to explicit employer requirements and the user's
-   preference. Named projects are optional; approved anonymized evidence works.
+6. Use the letter's own voice, design and master following
+   [Past applications and editable templates](document-templates.md). Apply the
+   employer's format requirements and the user's choices for this application.
+   Named projects are optional; approved anonymized evidence works.
 
 Produce a complete draft, with unresolved facts outside the copy-ready artifact.
 Never leave template tokens in a draft described as ready to send.
@@ -117,7 +120,9 @@ uncertainties and the rationale for edits outside the applicant-facing copy.
 If the user corrects an experience while reviewing one draft, reconcile the
 other requested draft and, when authorized, update the underlying record.
 
-Return both drafts in the requested language and format. If no document
+Fill the chosen CV and letter layouts independently. A supplied template for
+only one document is sufficient. Return both drafts in the requested language
+and format. If no document
 exporter is available, return complete copyable text and identify the
 outstanding export. When saving is requested, use separate versions linked
 to the same Opportunity and preserve the master CV. Verify each save

@@ -78,6 +78,12 @@ def validate(root):
         for key in ("setup", "profile", "schedule"):
             if not isinstance(template.get(key), dict):
                 errors.append(f"Local HQ template requires an object for {key}")
+        if isinstance(template.get("profile"), dict):
+            preferences = template["profile"].get("writing_preferences")
+            empty_document_preferences = {"design": {}, "wording": {}, "template_key": None}
+            for kind in ("cv", "letter"):
+                if not isinstance(preferences, dict) or preferences.get(kind) != empty_document_preferences:
+                    errors.append(f"Local HQ template requires blank {kind} design, wording and template choice")
         for key in ("experience", "opportunities", "activities", "documents", "runs"):
             if template.get(key) != []:
                 errors.append(f"Local HQ template requires an empty {key} collection")
@@ -91,6 +97,12 @@ def validate(root):
 
 
 def negative_tests():
+    def populate_template_choice(candidate):
+        path = candidate / "skills/career-optimizer/assets/career-hq.json"
+        template = json.loads(path.read_text(encoding="utf-8"))
+        template["profile"]["writing_preferences"]["letter"]["template_key"] = "example-letter"
+        path.write_text(json.dumps(template), encoding="utf-8")
+
     mutations = [
         lambda p: (p / "plugin.json").write_text('{"name":"INVALID"}', encoding="utf-8"),
         lambda p: (p / "skills/career-optimizer/references/onboarding.md").unlink(),
@@ -100,6 +112,7 @@ def negative_tests():
         ),
         lambda p: (p / "skills/career-optimizer/assets/career-hq.json").write_text("{", encoding="utf-8"),
         lambda p: (p / "skills/career-optimizer/assets/career-hq.json").write_text("{}", encoding="utf-8"),
+        populate_template_choice,
     ]
     for i, mutate in enumerate(mutations):
         with tempfile.TemporaryDirectory() as temp:
@@ -111,7 +124,7 @@ def negative_tests():
             except (ValueError, KeyError, FileNotFoundError):
                 continue
             raise AssertionError(f"Invalid fixture {i} was accepted")
-    print("Negative checks passed: malformed manifest, missing reference, private local path, cross-package link, invalid JSON, incomplete local template")
+    print("Negative checks passed: malformed manifest, missing reference, private local path, cross-package link, invalid JSON, incomplete local template, preselected document template")
 
 
 def main():

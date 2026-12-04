@@ -1,0 +1,3 @@
+b3f389b09544674bd1cc4aef227adcbe428e6f552e0e48f0673a3ace96ce39ad  Career-Optimizer-3.2.0.zip
+6b36ae103835604fd3c6c06e2667f0eafe2d7617a4e4ae956e0a8f4fea2d7ea6  career-optimizer-skill-3.2.0.zip
+00dfee7faf63221a32275d7cd079ad9215ad231f04c42bf4a4f07bee513cb5b7  Career-Optimizer-Start-Here.md

@@ -25,7 +25,7 @@ Create the Profile page and three databases below. Add Documents only when file 
 2. Verified role chronology, exact official titles, education and certifications with status/dates; evidence source and last confirmation date.
 3. Search preferences. Record ranked role families and seniority, target/excluded countries and industries, openness to adjacent roles or sectors, relocation, remote work locations, travel, timing and relevant work eligibility. For optional compensation capture currency and period. Keep a requirement, preference, exclusion, explicit openness or unanswered dimension distinguishable. A broad “open” answer may coexist with a specific exclusion.
 4. Evidence-backed strengths, transferable skills, known gaps; links to Experience.
-5. Voice and document conventions: language/spelling, approved sample, format preferences, master document/source links.
+5. Voice and document conventions. Preserve approved shared language, spelling, samples and master references. Add separate **CV defaults** and **Letter defaults** sections. Each can hold Design (font family, sizes, colors by use, layout), Wording (language, register, length, phrasing) and Template key (specific version in Documents or Profile). Record context, scope and review date when available. Leave unspecified preferences open. A later type-specific setting overrides only that part of the shared convention. An application-specific change belongs to the Opportunity or output. Update the default only when the user asks to reuse the change.
 6. Disclosure rules: what may be named, sensitive figures, approved generic wording, confidentiality exceptions explicitly confirmed by the user.
 7. Storage preferences and review date. Current salary, health/family context and other sensitive details are not required; save only with explicit opt-in.
 8. Employer preferences. Maintain named employers to watch, explicit avoid entries and any scope (for example, a subsidiary or country). Each current entry carries company, Company interest, scope, optional reason, source and review date. A neutral or unsure reaction may remain local to the card. When the user follows an employer, keep the watch entry even after a posting closes. Preserve corrections and their dates in Activities. An explicitly narrowed exception stays narrow.
@@ -98,7 +98,17 @@ Page body: context, source/user report, interview questions and debrief, draft-m
 
 ### Optional Documents database
 
-Name (Title), Kind (Select: CV, Letter, Portfolio, Certificate, Other), Version (Text), Source URL (URL), Opportunity (Relation or URL), Created On (Date), State (Select: Draft, Reviewed, Final), Notes (Text). Track durable files in a user-selected connected folder; a temporary chat download is labelled temporary, not permanent storage. Preserve source templates and earlier approved versions.
+Use the database where present, or keep a **Document references** section on Profile when the user wants a few reusable files. Both can carry the same fields. Preserve existing Name, Kind (CV, Letter, Portfolio, Certificate, Other), Version, Source URL, Opportunity, Created On, State and Notes. Add the following as properties or labelled page-body entries when used.
+
+| Field | Use |
+|---|---|
+| Record key, Purpose | Stable identity for this version. Distinguish Historical example, Template and Output. If a historical sample is also a chosen template, link a second reference to the same file. |
+| Locator, access state | User-approved durable URL, file reference or filename to reattach. Record when the exact source was last accessible. A temporary chat link needs a fresh copy for future use. |
+| Template map | For a Template, link observed sections/fields/placeholders to Profile, Experience, the posting or letter content. Keep uncertain mappings explicit. |
+| Source keys | For an Output, identify the exact template version and historical examples used. Preserve the association if the user later switches defaults. |
+| Document settings | Effective design and wording for this output, including any one-off changes. Link to the Opportunity when there is one. |
+
+Keep output files and source files distinct. A new template version gets a separate key and map; point the correct CV or Letter default to the new version when requested and read it back. A local-only file is accessible from Notion only if the user provides it to the current host or an authorized source can open it. Ask before storing any private file reference in Notion. On a restricted host use the existing approved notes/links and explain which file to attach. Earlier schema versions may have a master link or a shared format preference with no Purpose or Template map. Leave those records and IDs intact, use confirmed settings, and clarify ambiguous sources before designating a default template. These additive document fields are compatible with schema version 2.
 
 ## Create and verify in sequence
 

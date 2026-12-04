@@ -2,17 +2,17 @@
 
 ## Install in your app
 
-Use the download links on the [v3.1.0 release](https://github.com/jappelbaum20/career-optimizer/releases/tag/v3.1.0). Choose one route.
+Use the download links on the [v3.2.0 release](https://github.com/jappelbaum20/career-optimizer/releases/tag/v3.2.0). Choose one route.
 
 | App | Steps |
 |---|---|
-| ChatGPT Skills | Download `career-optimizer-skill-3.1.0.zip`. Under Plugins → Skills, choose Add → Upload from your computer, select the ZIP, and enable the skill. |
+| ChatGPT Skills | Download `career-optimizer-skill-3.2.0.zip`. Under Plugins → Skills, choose Add → Upload from your computer, select the ZIP, and enable the skill. |
 | Claude Skills | Download the same skill ZIP. Enable code execution and file creation if your account requires it. Under Customize → Skills, choose + → Create skill → Upload a skill, select the ZIP and enable it. |
-| ChatGPT plugin import | Download `Career-Optimizer-3.1.0.zip`. In Plugins, use the plugin ZIP import action where available. Enable Career Optimizer and select it in a new chat. |
+| ChatGPT plugin import | Download `Career-Optimizer-3.2.0.zip`. In Plugins, use the plugin ZIP import action where available. Enable Career Optimizer and select it in a new chat. |
 | Claude Code | Extract the skill ZIP under `~/.claude/skills/` for personal use or `.claude/skills/` in the intended project. Invoke `/career-optimizer` in a session with skill access. |
-| Codex | Use the repository marketplace command in the [README](https://github.com/jappelbaum20/career-optimizer/blob/v3.1.0/README.md) and install from that source. |
+| Codex | Use the repository marketplace command in the [README](https://github.com/jappelbaum20/career-optimizer/blob/v3.2.0/README.md) and install from that source. |
 
-Custom uploads and interface labels depend on your account and workspace. Upload through the app’s skill or plugin settings. Attaching a ZIP to a message only shares the file with that conversation. [Compatibility and official guides](https://github.com/jappelbaum20/career-optimizer/blob/v3.1.0/docs/COMPATIBILITY.md)
+Custom uploads and interface labels depend on your account and workspace. Upload through the app’s skill or plugin settings. Attaching a ZIP to a message only shares the file with that conversation. [Compatibility and official guides](https://github.com/jappelbaum20/career-optimizer/blob/v3.2.0/docs/COMPATIBILITY.md)
 
 ## Choose where to save
 
@@ -29,6 +29,20 @@ A user writing a letter today can say **“Draft the letter now and finish setup
 Type, dictate, or use voice mode if your app offers it. For example, tell the story of one project and let the assistant extract the employer, dates, your contribution and what changed. Check names and figures before they enter your record. You can skip questions, correct facts, or ask **“Where did we leave off?”**
 
 The assistant asks which roles, seniority levels, countries and industries interest you, what you would rule out, and where you are open to alternatives. Where you live, your eligibility to work remotely, and willingness to relocate are separate choices. Name companies to watch, companies to avoid, or say you would like to discover unfamiliar employers.
+
+## Use past documents and your own templates
+
+At the background and writing steps, you can share older CVs or cover letters. Say what each one is for. A past CV can help establish dates and achievements. A letter can show a voice you like or a phrase you want to avoid. The assistant checks uncertain facts and summarizes the preferences you want it to remember.
+
+If you want it to fill your layout, supply an editable CV, a letter template, or both. An ordinary, already-filled document can serve as a template. Point out any section to keep fixed. If you supply a PDF or scan and the host cannot safely edit the layout, it can use it as a visual reference, give you text by section, or work from an editable original you supply.
+
+> “Use this old CV for dates. Keep the CV template’s two-column layout and navy headings. Use my second letter as a voice sample. For letters, I prefer short paragraphs and a direct opening. Save those defaults.”
+
+For the next application, give the posting and ask the assistant to fill copies of your selected templates. You can say **“Make this letter’s headings green just this once”** or **“Use a different font for all my letters from now on.”** It applies the change at the scope you name. It checks the resulting files when the host supports editing and rendering.
+
+Your Career HQ records the agreed preferences, template versions and file references. Keep the originals at an accessible private location. In a fresh web chat you may need to attach the editable template again, even when the assistant can read the saved preferences. You can skip every upload and still request drafts.
+
+For a step-by-step explanation with quick, full, returning and urgent examples, see the [intake walkthrough](https://github.com/jappelbaum20/career-optimizer/blob/v3.2.0/docs/INTAKE-WALKTHROUGH.md).
 
 ## Review the first scan
 

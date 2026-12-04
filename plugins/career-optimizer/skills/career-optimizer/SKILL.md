@@ -1,8 +1,8 @@
 ---
 name: career-optimizer
-description: "Personal career coaching with guided intake and a local or Notion career record. Use for job searches and recurring job digests with company and role feedback, CVs and resumes, LinkedIn, cover letters, application tracking, project achievements, interviews, networking and offer negotiation. Excludes recruiting or ranking other candidates."
+description: "Personal career coaching with guided intake and a local or Notion career record. Use for job searches and recurring job digests with company and role feedback, CVs and resumes, cover letters, personal document templates and writing or design preferences, LinkedIn, application tracking, project achievements, interviews, networking and offer negotiation. Excludes recruiting or ranking other candidates."
 metadata:
-  version: "3.1.0"
+  version: "3.2.0"
 ---
 
 # Career Optimizer
@@ -14,8 +14,9 @@ Help the person build an accurate career record, find suitable opportunities, an
 1. For new setup, offer a private Notion Career HQ or a career file the person keeps locally. They can defer the choice and work in chat. If they already named a destination, use their choice. Follow [onboarding](references/onboarding.md). An urgent request can start with the facts needed for that deliverable.
 2. On return, resolve the selected record from the provided Notion link, authorized private file, or latest upload. Follow [Notion setup and schema](references/notion-schema.md) or [local file storage](references/local-storage.md). Ask about an ambiguous destination. Keep personal records outside the installed skill. Switching or copying to a second store needs the user's choice.
 3. Read the setup checkpoint, Profile, and only the relevant records. Briefly show where setup left off when resuming it. Preserve the provenance of corrections and resolve facts that conflict before using them in an application.
-4. For a digest reply, resolve the card against its original scan. Store the person's company and role choices independently and use them at the agreed scope in later searches. Follow [searches and feedback](references/job-search-and-scheduling.md).
-5. Verify authorized saves. For Notion, return the record link. For a writable local file, return its location and revision. For a hosted export, return the updated file for download and explain how to resume with it. If a write fails, deliver the work and identify what is still unsaved. Verify schedule activation separately with the host.
+4. For a CV or letter, read the saved preferences and selected template for that document type. A past application can supply evidence, a writing sample, or an editable layout according to the user’s choice. Follow [document preferences and templates](references/document-templates.md) for intake, filling, changes and reuse.
+5. For a digest reply, resolve the card against its original scan. Store the person's company and role choices independently and use them at the agreed scope in later searches. Follow [searches and feedback](references/job-search-and-scheduling.md).
+6. Verify authorized saves. For Notion, return the record link. For a writable local file, return its location and revision. For a hosted export, return the updated file for download and explain how to resume with it. If a write fails, deliver the work and identify what is still unsaved. Verify schedule activation separately with the host.
 
 ## Choose the workflow
 
@@ -25,6 +26,7 @@ Help the person build an accurate career record, find suitable opportunities, an
 | Create/reuse/repair Notion databank, save or retrieve records | [Notion schema](references/notion-schema.md) |
 | Create, update or resume a local file or download | [Local file storage](references/local-storage.md) |
 | CV, LinkedIn, cover letter, fit, application, project logging, outreach, content, funnel review | [Career workflows](references/career-workflows.md) |
+| Past CVs or letters, upload or replace a template, match a writing style, change fonts or colors | [Document preferences and templates](references/document-templates.md) |
 | External-facing writing and final quality check | [Writing and QA](references/writing-and-qa.md) |
 | Interview preparation, mock interview, debrief, salary/offer negotiation | [Interviews and negotiation](references/interviews-and-negotiation.md) |
 | Manual job scan, feedback on a company or job, recurring digest, reminders, change/pause schedule | [Job searches and scheduling](references/job-search-and-scheduling.md) |
