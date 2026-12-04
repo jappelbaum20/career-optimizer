@@ -1,5 +1,11 @@
 # Changes
 
+## 3.2.1 — 2026-12-04
+
+- Updated the plugin title and shortened the skill description to 184 characters for Claude and ChatGPT. The skill and plugin IDs stay stable.
+- Added a native Claude plugin package and Claude marketplace alongside the portable skill and OpenAI plugin.
+- Verified both plugin installation paths with the vendor CLIs and documented the public reference implementations.
+
 ## 3.2.0 — 2026-12-04
 
 - Intake explicitly invites past CVs and letters. The user can use a document for facts, writing style, layout, or more than one purpose.

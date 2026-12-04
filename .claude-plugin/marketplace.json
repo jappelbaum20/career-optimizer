@@ -1,0 +1,17 @@
+{
+  "name": "career-optimizer",
+  "owner": {
+    "name": "jappelbaum20",
+    "url": "https://github.com/jappelbaum20"
+  },
+  "plugins": [
+    {
+      "name": "career-optimizer",
+      "source": "./plugins/career-optimizer",
+      "description": "Use for job searches, company and role feedback, CVs, resumes, cover letters and interview prep. Tailor your own templates and track applications with a local or Notion career profile."
+    }
+  ],
+  "metadata": {
+    "description": "Personal job search and application tools from Career Optimizer."
+  }
+}

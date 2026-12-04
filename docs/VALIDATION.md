@@ -1,5 +1,18 @@
 # Career Optimizer validation
 
+## 3.2.1 · December 4, 2026
+
+The v3.2.0 standalone skill description was 403 characters. The revised 184-character description fits Anthropic’s published custom-skill limit. The package builder now rejects a 201-character description even if the skill and both plugin manifests agree. A second regression check rejects a missing native Claude manifest.
+
+| Tested artifact | Method and observed result |
+|---|---|
+| Portable skill ZIP | Extracted the distribution ZIP and ran the Agent Skills reference CLI against its single `career-optimizer/` folder. It reported a valid skill. [Reference implementation tested](https://github.com/agentskills/agentskills/tree/83021e2be457a9b6679148719c1f6074f0ad975e/skills-ref) |
+| Claude plugin | Claude Code 2.1.336 strictly validated the marketplace and the extracted plugin manifest. Installed the extracted package from a local marketplace into a fresh CLI profile. Its inventory showed **Career Optimizer — Job Search & Applications**, version 3.2.1, and one skill named `career-optimizer`. |
+| OpenAI plugin ZIP | Validated the root manifest against the Agent Plugins schema. Installed the extracted package through a local marketplace in an isolated Codex CLI 0.172.0-alpha.2 profile. The CLI reported version 3.2.1 installed and enabled. |
+| Archives | Rebuilt all three archives in separate directories, compared each skill member with the source files, and verified the checksum list. All nine negative fixtures were rejected. |
+
+The CLI tests covered discovery and installation. Hosted uploads in ChatGPT, Claude chat and Cowork, account-specific scanning and public directory submission were outside the test. The Claude validator checks public catalog eligibility separately. Its catalog report flags a missing license and listing icon. Direct installation succeeded. [Vendor documentation and public implementation comparisons](COMPATIBILITY.md)
+
 ## 3.2.0 · December 4, 2026
 
 **Intake review.** A separate agent traced five fictional entry points against the skill instructions. They covered a quick shortlist without documents, a full spoken intake, a returning user with a paused schedule, an urgent letter with no save, and a CV layout accompanied by an old letter used for tone. The review led to explicit quick paths for a CV-only user or an exploratory search, optional work/study/volunteering examples, and an immediately usable starting layout when no template is supplied. The questions, decision rules and remaining usability questions are in the [intake walkthrough](INTAKE-WALKTHROUGH.md). These are instruction walkthroughs. They do not measure how long setup takes real users.

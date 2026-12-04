@@ -1,18 +1,22 @@
-# Set up Career Optimizer
+# Set up Career Optimizer for ChatGPT or Claude
 
 ## Install in your app
 
-Use the download links on the [v3.2.0 release](https://github.com/jappelbaum20/career-optimizer/releases/tag/v3.2.0). Choose one route.
+Use the download links on the [v3.2.1 release](https://github.com/jappelbaum20/career-optimizer/releases/tag/v3.2.1). Choose one route.
 
 | App | Steps |
 |---|---|
-| ChatGPT Skills | Download `career-optimizer-skill-3.2.0.zip`. Under Plugins → Skills, choose Add → Upload from your computer, select the ZIP, and enable the skill. |
+| ChatGPT Skills | Download `career-optimizer-skill-3.2.1.zip`. Under Plugins → Skills, choose Add → Upload from your computer, select the ZIP, and enable the skill. |
 | Claude Skills | Download the same skill ZIP. Enable code execution and file creation if your account requires it. Under Customize → Skills, choose + → Create skill → Upload a skill, select the ZIP and enable it. |
-| ChatGPT plugin import | Download `Career-Optimizer-3.2.0.zip`. In Plugins, use the plugin ZIP import action where available. Enable Career Optimizer and select it in a new chat. |
-| Claude Code | Extract the skill ZIP under `~/.claude/skills/` for personal use or `.claude/skills/` in the intended project. Invoke `/career-optimizer` in a session with skill access. |
-| Codex | Use the repository marketplace command in the [README](https://github.com/jappelbaum20/career-optimizer/blob/v3.2.0/README.md) and install from that source. |
+| ChatGPT plugin import | Download `Career-Optimizer-3.2.1.zip`. In Plugins, use the plugin ZIP import action where available. Enable Career Optimizer and select it in a new chat. |
+| Claude plugin (chat or Cowork) | Upload `career-optimizer-claude-3.2.1.plugin` in Customize → Plugins where custom uploads are enabled. [Claude plugins](https://support.claude.com/en/articles/13837440-use-plugins-in-claude) |
+| Claude Code plugin | Add the GitHub marketplace with `/plugin marketplace add jappelbaum20/career-optimizer`, then run `/plugin install career-optimizer@career-optimizer`. |
+| Claude Code standalone skill | Extract the skill ZIP under `~/.claude/skills/` for personal use or `.claude/skills/` in the intended project. Invoke `/career-optimizer` in a session with skill access. |
+| Codex | Use the repository marketplace command in the [README](https://github.com/jappelbaum20/career-optimizer/blob/v3.2.1/README.md) and install from that source. |
 
-Custom uploads and interface labels depend on your account and workspace. Upload through the app’s skill or plugin settings. Attaching a ZIP to a message only shares the file with that conversation. [Compatibility and official guides](https://github.com/jappelbaum20/career-optimizer/blob/v3.2.0/docs/COMPATIBILITY.md)
+Custom uploads and interface labels depend on your account and workspace. Upload through the app’s skill or plugin settings. Attaching a ZIP to a message only shares the file with that conversation. [Compatibility and official guides](https://github.com/jappelbaum20/career-optimizer/blob/v3.2.1/docs/COMPATIBILITY.md)
+
+After installation, start a new chat and ask **“Use Career Optimizer to tailor my CV and a cover letter for this posting.”** Select the skill or plugin explicitly if your host offers a picker. Its identifier is `career-optimizer`.
 
 ## Choose where to save
 
@@ -42,7 +46,7 @@ For the next application, give the posting and ask the assistant to fill copies 
 
 Your Career HQ records the agreed preferences, template versions and file references. Keep the originals at an accessible private location. In a fresh web chat you may need to attach the editable template again, even when the assistant can read the saved preferences. You can skip every upload and still request drafts.
 
-For a step-by-step explanation with quick, full, returning and urgent examples, see the [intake walkthrough](https://github.com/jappelbaum20/career-optimizer/blob/v3.2.0/docs/INTAKE-WALKTHROUGH.md).
+For a step-by-step explanation with quick, full, returning and urgent examples, see the [intake walkthrough](https://github.com/jappelbaum20/career-optimizer/blob/v3.2.1/docs/INTAKE-WALKTHROUGH.md).
 
 ## Review the first scan
 

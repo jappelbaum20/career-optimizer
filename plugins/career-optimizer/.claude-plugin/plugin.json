@@ -1,0 +1,21 @@
+{
+  "name": "career-optimizer",
+  "version": "3.2.1",
+  "description": "Use for job searches, company and role feedback, CVs, resumes, cover letters and interview prep. Tailor your own templates and track applications with a local or Notion career profile.",
+  "author": {
+    "name": "jappelbaum20",
+    "url": "https://github.com/jappelbaum20"
+  },
+  "homepage": "https://github.com/jappelbaum20/career-optimizer",
+  "repository": "https://github.com/jappelbaum20/career-optimizer",
+  "keywords": [
+    "career",
+    "job-search",
+    "cv",
+    "resume",
+    "cover-letter",
+    "interviews",
+    "notion"
+  ],
+  "displayName": "Career Optimizer — Job Search & Applications"
+}

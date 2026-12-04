@@ -1,0 +1,4 @@
+e66164f684e83a8c42cee3dbc60b7c4537934219055224ebab7e8ee52ae7da10  Career-Optimizer-3.2.1.zip
+14ac599d5abb76c065d0653d397e494a3ca9553cea5e8404b119c6102511c37c  career-optimizer-claude-3.2.1.plugin
+b85a5d9c6501d7cc8ba9d39fd10592c08993cf8c24098d4a4084c686bd98665f  career-optimizer-skill-3.2.1.zip
+e1ce4f64c50c256e514cef8ae0cd9954d56a9f966842f7963adae0427bbf99e2  Career-Optimizer-Start-Here.md

@@ -1,6 +1,6 @@
 {
   "name": "career-optimizer",
-  "interface": { "displayName": "Career Optimizer by jappelbaum20" },
+  "interface": { "displayName": "Career Optimizer — Job Search & Applications" },
   "plugins": [
     {
       "name": "career-optimizer",

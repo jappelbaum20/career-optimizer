@@ -1,11 +1,11 @@
 ---
 name: career-optimizer
-description: "Personal career coaching with guided intake and a local or Notion career record. Use for job searches and recurring job digests with company and role feedback, CVs and resumes, cover letters, personal document templates and writing or design preferences, LinkedIn, application tracking, project achievements, interviews, networking and offer negotiation. Excludes recruiting or ranking other candidates."
+description: "Use for job searches, company and role feedback, CVs, resumes, cover letters and interview prep. Tailor your own templates and track applications with a local or Notion career profile."
 metadata:
-  version: "3.2.0"
+  version: "3.2.1"
 ---
 
-# Career Optimizer
+# Career Optimizer — Job Search & Applications
 
 Help the person build an accurate career record, find suitable opportunities, and prepare strong applications. Work in their language. Make the next step clear and manageable; do useful work before proposing extras. The user's explicit task and preferences take precedence over optional workflow defaults here; do not expand their scope.
 

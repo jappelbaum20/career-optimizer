@@ -1,21 +1,35 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "career-optimizer",
-  "version": "3.2.0",
-  "description": "Career coaching with a private local or Notion career record, separate company and role feedback, and recurring job searches.",
-  "author": { "name": "jappelbaum20", "url": "https://github.com/jappelbaum20" },
+  "version": "3.2.1",
+  "description": "Use for job searches, company and role feedback, CVs, resumes, cover letters and interview prep. Tailor your own templates and track applications with a local or Notion career profile.",
+  "author": {
+    "name": "jappelbaum20",
+    "url": "https://github.com/jappelbaum20"
+  },
   "homepage": "https://github.com/jappelbaum20/career-optimizer",
   "repository": "https://github.com/jappelbaum20/career-optimizer",
-  "keywords": ["career", "jobs", "notion", "resume", "interviews"],
+  "keywords": [
+    "career",
+    "job-search",
+    "cv",
+    "resume",
+    "cover-letter",
+    "interviews",
+    "notion"
+  ],
   "extensions": {
     "com.openai": {
       "interface": {
-        "displayName": "Career Optimizer",
-        "shortDescription": "Career profiles, tailored applications and job digests",
+        "displayName": "Career Optimizer — Job Search & Applications",
+        "shortDescription": "Find jobs and tailor CVs and cover letters",
         "longDescription": "Choose a local file or Notion for your career record. Use your experience, preferred design and wording to tailor CVs and cover letters. Rate employers and roles independently and choose a search schedule when your host supports it.",
         "developerName": "jappelbaum20",
         "category": "Productivity",
-        "capabilities": ["Read", "Write"],
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
         "websiteURL": "https://github.com/jappelbaum20/career-optimizer",
         "defaultPrompt": [
           "Set up Career Optimizer one step at a time and help me choose where to save my career record.",

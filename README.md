@@ -1,17 +1,19 @@
-# Career Optimizer
+# Career Optimizer — Job Search & Applications
 
-A skill for ChatGPT and Claude that turns your career history into a job search and tailored applications. Start with a private Notion page or a career file you keep locally. You can try it in chat before choosing.
+A skill and plugin for ChatGPT and Claude. Find jobs, track the companies and roles you like, and tailor CVs and cover letters using your own templates. Start with a private Notion page or a career file you keep locally. You can try it in chat before choosing.
 
-[Download v3.2.0](https://github.com/jappelbaum20/career-optimizer/releases/tag/v3.2.0) · [Setup guide](docs/START-HERE.md)
+[Download v3.2.1](https://github.com/jappelbaum20/career-optimizer/releases/tag/v3.2.1) · [Setup guide](docs/START-HERE.md)
 
 ## Install
 
 | Where you use it | What to install |
 |---|---|
-| ChatGPT Skills or Claude Skills | Download `career-optimizer-skill-3.2.0.zip` from the release and upload it in your app’s Skills settings. |
-| ChatGPT with plugin ZIP import | Download `Career-Optimizer-3.2.0.zip` and use the plugin import flow. |
-| Claude Code | Extract the skill ZIP into your personal or project skills directory so it contains `career-optimizer/SKILL.md`. |
-| Codex repository marketplace | Run `codex plugin marketplace add jappelbaum20/career-optimizer --ref v3.2.0` and install Career Optimizer from that source. |
+| ChatGPT Skills or Claude Skills | Download `career-optimizer-skill-3.2.1.zip` from the release and upload it in your app’s Skills settings. |
+| ChatGPT with plugin ZIP import | Download `Career-Optimizer-3.2.1.zip` and use the plugin import flow. |
+| Claude plugin (chat or Cowork) | Download `career-optimizer-claude-3.2.1.plugin` and upload it under Customize → Plugins where custom uploads are available. |
+| Claude Code plugin | Run `/plugin marketplace add jappelbaum20/career-optimizer`, then `/plugin install career-optimizer@career-optimizer`. |
+| Claude Code standalone skill | Extract the skill ZIP into your personal or project skills directory so it contains `career-optimizer/SKILL.md`. |
+| Codex repository marketplace | Run `codex plugin marketplace add jappelbaum20/career-optimizer --ref v3.2.1` and install Career Optimizer from that source. |
 
 Use the named download links in the release notes. GitHub’s automatic source archives contain the whole development repository. Host controls and permissions vary by account. [Installation details and official guides](docs/COMPATIBILITY.md)
 

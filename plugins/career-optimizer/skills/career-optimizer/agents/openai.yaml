@@ -1,6 +1,6 @@
 interface:
-  display_name: "Career Optimizer"
-  short_description: "Tailored CVs, cover letters and personal job searches"
+  display_name: "Career Optimizer — Job Search & Applications"
+  short_description: "Find jobs and tailor CVs and cover letters"
   default_prompt: "Use $career-optimizer to help me choose local or Notion storage and guide me through my first intake step."
 policy:
   allow_implicit_invocation: true
