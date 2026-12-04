@@ -2,7 +2,7 @@
 
 ## Install in your app
 
-Use the two named assets on the [v3.1.0 release](https://github.com/jappelbaum20/career-optimizer/releases/tag/v3.1.0). Choose one route.
+Use the download links on the [v3.1.0 release](https://github.com/jappelbaum20/career-optimizer/releases/tag/v3.1.0). Choose one route.
 
 | App | Steps |
 |---|---|

@@ -13,7 +13,7 @@ A skill for ChatGPT and Claude that turns your career history into a job search 
 | Claude Code | Extract the skill ZIP into your personal or project skills directory so it contains `career-optimizer/SKILL.md`. |
 | Codex repository marketplace | Run `codex plugin marketplace add jappelbaum20/career-optimizer --ref v3.1.0` and install Career Optimizer from that source. |
 
-Use the named release assets. GitHub’s automatic source archives contain the whole development repository. Host controls and permissions vary by account. [Installation details and official guides](docs/COMPATIBILITY.md)
+Use the named download links in the release notes. GitHub’s automatic source archives contain the whole development repository. Host controls and permissions vary by account. [Installation details and official guides](docs/COMPATIBILITY.md)
 
 ## Start here
 
